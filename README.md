@@ -1,6 +1,6 @@
 # AI-Powered Telegram Chatbot (`@Kim97_bot`) with n8n & Google Gemini
 
-An automated, context-aware Telegram assistant built with **n8n** and **Google Gemini**. It listens for incoming Telegram messages in real time, maintains per-user conversation history via a sliding context window, and sends intelligent replies back to the chat.
+An automated, context-aware Telegram assistant (**[@Kim97_bot](https://t.me/Kim97_bot)**) built with **n8n** and **Google Gemini**. It listens for incoming Telegram messages in real time, maintains per-user conversation history via a sliding context window, and sends intelligent replies back to the chat.
 
 ## Architecture
 

@@ -17,6 +17,8 @@ An automated, context-aware Telegram assistant built with **n8n** and **Google G
               │    (Chat LLM)       │     │ (Sliding Window: 5) │
               └─────────────────────┘     └─────────────────────┘
 ```
+<img width="1745" height="801" alt="agent" src="https://github.com/user-attachments/assets/8e5f05d0-d348-4f36-80a7-a1c7380bd711" />
+
 
 ## Features
 - **Real-Time Webhook Trigger:** Uses the n8n Telegram Trigger node to capture incoming messages immediately.
